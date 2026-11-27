@@ -1,0 +1,7 @@
+/node_modules
+.DS_Store
+.env*
+!.env.sample
+.office-status-state.json
+.office-status-tokens.json
+.slack-user-map.json
